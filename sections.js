@@ -12,7 +12,7 @@ SEC:{"1A":[["Hook",0,"A-hook"],["The story",4,"A-story"],["The research",8,"A-re
 "1E":[["Hook",0,"E-hook"],["The research",5,"E-research"],["The example",7,"E-example"],["Ending",10,"E-ending"]],
 "2A":[["Hook",0,"A-hook"],["Why it works",4,"A-research"],["The problem",8,"A-problem"],["The move",9,"A-move"],["Ending",11,"A-ending"]],
 "2B":[["Hook",0,"B-hook"],["Step 1",3,"B-step1"],["Step 2",6,"B-step2"],["Step 3",7,"B-step3"],["Recap + ending",10,"B-recap"]],
-"2C":[["Hook",0,"C-hook"],["The research",4,"C-research"],["Example",7,"C-example"],["Ending",9,"C-ending"]],
+"2C":[["Hook",0,"C-hook"],["The research",4,"C-research"],["Example",8,"C-example"],["Ending",10,"C-ending"]],
 "2D":[["Hook",0,"D-hook"],["The list",1,"D-items"],["Ending",7,"D-ending"]],
 "2E":[["Hook",0,"E-hook"],["The research",4,"E-research"],["The example",6,"E-example"],["Ending",7,"E-ending"]],
 "3A":[["Hook",0,"A-hook"],["The research",5,"A-research"],["The move",7,"A-move"],["Ending",9,"A-ending"]],
