@@ -2,7 +2,7 @@ const fs=require('fs');const EX=require('./exact_data.js');const R=require('./id
 const src=fs.readFileSync('plan.js','utf8');
 const {F,I}=new Function(src.slice(src.indexOf('const F='),src.indexOf('const TPL='))+';return {F,I}')();
 const tab=(h,l,on)=>`<a href="${h}" style="padding:6px 14px;border-radius:20px;text-decoration:none;background:${on?'#222':'#eee'};color:${on?'#fff':'#222'}">${l}</a>`;
-const nav=`<nav style="position:sticky;top:0;z-index:9;background:#faf8f5;border-bottom:1px solid #ddd;padding:10px 0;margin:-18px 0 10px;display:flex;gap:8px;flex-wrap:wrap">${tab('index.html','Reel breakdowns')}${tab('plan.html','The 5×5 plan')}${tab('scripts.html','The 25 scripts')}${tab('dates.html','Date scripts: old vs new')}${tab('review.html','Review: what I’d change')}${tab('revised.html','The 5×5, revised')}${tab('idea1.html','Idea 1, ready to film',1)}</nav>`;
+const nav=`<nav style="position:sticky;top:0;z-index:9;background:#faf8f5;border-bottom:1px solid #ddd;padding:10px 0;margin:-18px 0 10px;display:flex;gap:8px;flex-wrap:wrap">${tab('index.html','Reel breakdowns')}${tab('plan.html','The 5×5 plan')}${tab('scripts.html','The 25 scripts')}${tab('dates.html','Date scripts: old vs new')}${tab('review.html','Review: what I’d change')}${tab('revised.html','The 5×5, revised')}${tab('idea1.html','Idea 1, ready to film',1)}${tab('ideas25.html','Ideas 2–5')}</nav>`;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const LIVE={A:'69.1K likes',B:'99.1K likes',C:'49.1K likes',D:'16.1K likes',E:'25K likes'};
 const DROP={};
