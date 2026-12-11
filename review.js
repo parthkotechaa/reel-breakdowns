@@ -1,6 +1,6 @@
 const fs=require('fs');const X=require('./exact_data.js');
 const tab=(h,l,on)=>`<a href="${h}" style="padding:6px 14px;border-radius:20px;text-decoration:none;background:${on?'#222':'#eee'};color:${on?'#fff':'#222'}">${l}</a>`;
-const nav=`<nav style="position:sticky;top:0;z-index:9;background:#faf8f5;border-bottom:1px solid #ddd;padding:10px 0;margin:-18px 0 10px;display:flex;gap:8px;flex-wrap:wrap">${tab('index.html','Reel breakdowns')}${tab('plan.html','The 5×5 plan')}${tab('scripts.html','The 25 scripts')}${tab('dates.html','Date scripts: old vs new')}${tab('review.html','Review: what I’d change',1)}${tab('revised.html','The 5×5, revised')}</nav>`;
+const nav=`<nav style="position:sticky;top:0;z-index:9;background:#faf8f5;border-bottom:1px solid #ddd;padding:10px 0;margin:-18px 0 10px;display:flex;gap:8px;flex-wrap:wrap">${tab('index.html','Reel breakdowns')}${tab('plan.html','The 5×5 plan')}${tab('scripts.html','The 25 scripts')}${tab('dates.html','Date scripts: old vs new')}${tab('review.html','Review: what I’d change',1)}${tab('revised.html','The 5×5, revised')}${tab('idea1.html','Idea 1, ready to film')}</nav>`;
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const S=id=>X.S.find(s=>s.id==id);
 // kind: fix = drifts from the reference, check = fact to confirm before filming, note = worth knowing
