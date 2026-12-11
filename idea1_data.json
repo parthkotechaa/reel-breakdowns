@@ -66,7 +66,17 @@
    28,
    30,
    31
-  ]
+  ],
+  "ost": {
+   "Hook": [
+    [
+     "How overthinkers finally get out of their head",
+     "How overthinkers finally get out of their head",
+     null
+    ]
+   ],
+   "_cap": "Yellow two-line captions of the spoken words, under the photos."
+  }
  },
  "1B": {
   "lines": [
@@ -150,7 +160,73 @@
    26
   ],
   "title": "Stop choking under pressure",
-  "title_why": "“Choking on your goals” reads oddly. “Choking under pressure” is Beilock’s own term."
+  "title_why": "“Choking on your goals” reads oddly. “Choking under pressure” is Beilock’s own term.",
+  "ost": {
+   "Hook": [
+    [
+     "How to systematically / DESIGN YOUR ENVIRONMENT / (Follow this protocol)",
+     "How to systematically / HANDLE PRESSURE / (Follow this protocol)",
+     null
+    ]
+   ],
+   "Series line": [
+    [
+     "Systematically Improv… / (How to design your e…",
+     "Your series name",
+     "The frame cuts this title off, so I can’t read all of it. Copy it once you’ve checked the reel; until then use your series name."
+    ]
+   ],
+   "Step 1": [
+    [
+     "Step 1) FIND THE FRICTION / YOUR ROOM (you shape it)",
+     "Step 1) FIND THE PRESSURE / YOUR DAY (you shape it)",
+     null
+    ]
+   ],
+   "Step 2": [
+    [
+     "Card: “The 1st Law of Behavior Change: Make it obvious.” James Clear, Atomic Habits (2018)",
+     "Card: a highlighted line from W. Timothy Gallwey, The Inner Game of Tennis (1974)",
+     "Use the book’s own words for “bounce, hit” on the card. I don’t have the page in front of me, so I haven’t written the quote."
+    ]
+   ],
+   "Step 3": [
+    [
+     "Step 3) PUT BAD HABITS OUT OF REACH",
+     "Step 3) PUT THE SCOREBOARD OUT OF REACH",
+     null
+    ]
+   ],
+   "Step 4": [
+    [
+     "Step 4) CLEAN YOUR FEED",
+     "Step 4) CLEAN YOUR SELF-TALK",
+     null
+    ]
+   ],
+   "Step 5": [
+    [
+     "Step 5) MAKE YOUR WALLS TALK",
+     "Step 5) MAKE YOUR WALLS TALK",
+     null
+    ]
+   ],
+   "Final step": [
+    [
+     "Step 6) CHOOSE THE ROOMS YOU ENTER / THE ROOMS YOU ENTER (they shape you)",
+     "Step 6) CHOOSE THE ROOMS YOU ENTER / THE ROOMS YOU ENTER (they shape you)",
+     null
+    ]
+   ],
+   "Ending": [
+    [
+     "THE SYSTEM / 1) Find the friction 2) Good habits in your path 3) Bad habits out of reach 4) Clean your feed 5) Make your walls talk 6) Choose the rooms you enter",
+     "THE SYSTEM / 1) Find the pressure 2) Give your brain one job 3) Scoreboard out of reach 4) Clean your self-talk 5) Make your walls talk 6) Choose the rooms you enter",
+     null
+    ]
+   ],
+   "_cap": "One word at a time in white serif, low on the screen."
+  }
  },
  "1C": {
   "lines": [
@@ -180,7 +256,24 @@
    4,
    6,
    10
-  ]
+  ],
+  "ost": {
+   "Hook": [
+    [
+     "“your” (small, green) / Third Place (large script) / I think everyone should have a third place",
+     "“the” (small, green) / Backwards Law (large script) / I think everyone should know about the backwards law",
+     "The reference says “your Third Place”. “your Backwards Law” doesn’t make sense, so the small word becomes “the”."
+    ]
+   ],
+   "The examples": [
+    [
+     "Small white label under each pin, e.g. “a conversation you overhear”",
+     "Small white label under each pin: the mirror at the gym, the scale every morning, the follower count, the bank app",
+     null
+    ]
+   ],
+   "_cap": "Small white subtitles of the spoken words."
+  }
  },
  "1D": {
   "lines": [
@@ -204,7 +297,29 @@
   "round2": [
    1,
    5
-  ]
+  ],
+  "ost": {
+   "Hook": [
+    [
+     "You’re an instant icon / to me if…",
+     "You’re an instant icon / to me if…",
+     null
+    ]
+   ],
+   "Each item": [
+    [
+     "4 / a secret hotel",
+     "4 / a quiet goal",
+     null
+    ],
+    [
+     "8 / stories over photos + MORE STORIES than photos",
+     "8 / stories over excuses + MORE STORIES than excuses",
+     "The frames only show the labels for items 4 and 8, so the other labels aren’t copied yet."
+    ]
+   ],
+   "_cap": "Short white captions of the spoken words."
+  }
  },
  "1E": {
   "lines": [
@@ -249,6 +364,16 @@
    8,
    9,
    11
-  ]
+  ],
+  "ost": {
+   "Hook": [
+    [
+     "the paradox of visibility",
+     "the paradox of stress",
+     null
+    ]
+   ],
+   "_cap": "One word at a time in bold white. After the hook, the only text on screen is these captions."
+  }
  }
 }
