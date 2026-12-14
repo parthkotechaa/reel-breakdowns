@@ -29,6 +29,6 @@ Life gets better when you stop giving these small details more time than they de
 const K='ship-joey:';const tas=[...document.querySelectorAll('textarea')];
 tas.forEach(t=>{try{t.value=localStorage.getItem(K+t.dataset.k)||t.defaultValue}catch(e){}t.addEventListener('input',()=>{try{localStorage.setItem(K+t.dataset.k,t.value)}catch(e){}})});
 const rows=[...document.querySelectorAll('tbody tr')];
-document.getElementById('copy').onclick=()=>{const txt=rows.map(r=>{const [a,b]=r.querySelectorAll('textarea');const lab=r.querySelector('.n').textContent;return lab+': '+(a.value||'[blank]')+(b.value?'\n  On screen: '+b.value:'')}).join('\n');navigator.clipboard.writeText(txt).then(()=>{document.getElementById('note').textContent='Copied.'}).catch(()=>{document.getElementById('note').textContent='Couldn’t copy in this browser.'})};
+document.getElementById('copy').onclick=()=>{const txt=rows.map(r=>{const a=r.querySelector('textarea');return a?a.value.trim():''}).filter(Boolean).join('\n');navigator.clipboard.writeText(txt).then(()=>{document.getElementById('note').textContent='Copied.'}).catch(()=>{document.getElementById('note').textContent='Couldn’t copy in this browser.'})};
 document.getElementById('clear').onclick=()=>{if(!confirm('Clear everything you wrote on this page?'))return;tas.forEach(t=>{t.value='';try{localStorage.removeItem(K+t.dataset.k)}catch(e){}});document.getElementById('note').textContent='Cleared.'};
 </script></body></html>
