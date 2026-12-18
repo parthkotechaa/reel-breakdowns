@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The job you choose</title>
+<style>body{font-family:-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial,sans-serif;max-width:1100px;margin:0 auto;padding:18px;line-height:1.5;color:#1d1d1f;background:#faf8f5}h1,h2{font-family:Georgia,serif}h2{border-top:2px solid #222;padding-top:16px;margin-top:40px}.meta{color:#666;font-size:.92em}.card{background:#fff;border:1px solid #e5e0d8;border-radius:14px;padding:16px;margin:16px 0}.hook{font-family:Georgia,serif;font-size:1.5em;font-style:italic}.frames{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}.frames figure{margin:0;flex:0 0 190px}.frames img{width:190px;border-radius:10px;display:block}.frames figcaption{font-size:.82em;margin-top:4px}.tr p{margin:6px 0}table{width:100%;border-collapse:collapse}td,th{vertical-align:top;padding:10px;border-bottom:1px solid #e5e0d8;text-align:left}th{font-size:.85em;color:#666}.n{width:70px;font-weight:600;font-size:.85em;color:#666}.orig{width:45%}.ost{display:block;font-size:.82em;color:#8a6d1f;margin-top:6px}.ost.none{color:#aaa}.line{border:1px solid #d8d2c8;border-radius:8px;padding:8px;min-height:40px;background:#fffdf8;white-space:pre-wrap}.ph{color:#d00000}.legend{font-weight:400;color:#666;margin-left:8px}textarea{width:100%;box-sizing:border-box;font:inherit;border:1px solid #d8d2c8;border-radius:8px;padding:8px;min-height:58px;background:#fffdf8}textarea.small{min-height:36px;font-size:.9em;margin-top:6px}.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}button{font:inherit;padding:8px 14px;border-radius:20px;border:1px solid #222;background:#222;color:#fff;cursor:pointer}button.alt{background:#fff;color:#222}@media(max-width:760px){.n{display:none}.orig{width:auto}tr{display:block;border-bottom:2px solid #e5e0d8}td{display:block;border:0;padding:6px 0}}</style></head><body><nav style="position:sticky;top:0;z-index:9;background:#faf8f5;border-bottom:1px solid #ddd;padding:10px 0;margin:-18px 0 10px;display:flex;gap:8px;flex-wrap:wrap"><a href="index.html" style="padding:6px 14px;border-radius:20px;text-decoration:none;background:#eee;color:#222">Reel breakdowns</a><a href="scripts.html" style="padding:6px 14px;border-radius:20px;text-decoration:none;background:#222;color:#fff">Scripts</a></nav>
+<h1>The job you choose</h1>
+<p class="meta">Inspo format: <a href="https://www.instagram.com/p/DZGujQzu5n2/" target="_blank">Watch on Instagram</a> · not on the Reel breakdowns tab. Your own script, not a 1:1 of that reel's script.</p>
+<h2>On-screen text hook</h2><div class="card"><div class="hook">your job decides your life (or future)</div><p class="meta">Your words. You haven't picked “life” or “future” yet.</p></div>
+<h2>Your script</h2>
+<div class="bar"><button id="copy">Copy my script</button><button class="alt" id="clear">Reset to my script</button><span class="meta" id="note"></span></div>
+<div class="card"><div class="line" id="script" contenteditable="true">the job you choose
+is the biggest decision of your 20s
+and the salary is the least important part
+
+and most people never consider
+the city,
+people
+and company culture of their job
+
+the city you live in
+is directly correlated
+to the type and amount of opportunities
+you have access to
+
+the people you&#x27;re with
+for 40+ hours a week
+will change your beliefs and personality
+whether you like it or not
+
+and your company culture
+will either teach you
+that working hard leads to more personal success
+or that it leads to more stress,
+less time
+and zero recognition
+
+so before you pick your job,
+think about everything else that will be affected
+because those things will impact you
+for much longer than just 1 year</div></div>
+<p class="meta">Your script, word for word, with your line breaks. Text you type saves in this browser and shows instead. Made for Parth · Dec 2026</p>
+<script>
+const K='job-choice:script';const el=document.getElementById('script');const d=el.innerHTML;
+try{const v=localStorage.getItem(K);if(v!==null)el.innerHTML=v}catch(e){}
+el.addEventListener('input',()=>{try{localStorage.setItem(K,el.innerHTML)}catch(e){}});
+document.getElementById('copy').onclick=()=>{navigator.clipboard.writeText(el.innerText.trim()).then(()=>{document.getElementById('note').textContent='Copied.'}).catch(()=>{document.getElementById('note').textContent='Couldn’t copy in this browser.'})};
+document.getElementById('clear').onclick=()=>{if(!confirm('Clear your changes and go back to your script?'))return;el.innerHTML=d;try{localStorage.removeItem(K)}catch(e){}document.getElementById('note').textContent='Back to your script.'};
+</script></body></html>
